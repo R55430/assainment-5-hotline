@@ -15,11 +15,11 @@ function updateCoinDisplay(number){
 function callService(serviceName){
     if(number < 20){
         alert("coin nei")
-        return
+        return;
  }
 else{
  number = parseInt(number) - 20;
-         updateCoinDisplay();
+         updateCoinDisplay(number);
          
          alert(`"${serviceName}"`)
 
