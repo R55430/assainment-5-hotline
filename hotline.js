@@ -14,7 +14,7 @@ function updateCoinDisplay(number){
 // call function
 function callService(serviceName){
     if(number < 20){
-        alert("coin nei")
+        alert("Not available enough coins...for calling needs 20 coins")
         return;
  }
 else{
